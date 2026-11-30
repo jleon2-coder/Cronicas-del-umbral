@@ -5,27 +5,27 @@ Cada nivel tiene mapa, paleta, enemigos, peligro ambiental, jefe y recompensa pr
 ### Nivel 1 — Catacumbas del Juramento
 Mazmorra medieval abandonada: piedra gris, marrón y negro con tonos rojizos; pilares y cámaras funerarias. **Mecánica especial:** trampas de pinchos, unas siempre activas y otras que se activan periódicamente. Enemigos: esqueletos guerreros, murciélagos cavernarios, ratas de cripta (en grupo) y guardianes óseos. **Jefe:** El Guardián del Osario → primer fragmento.
 
-![Nivel 1](img-nivel1.png)
+<img width="825" height="625" alt="img-nivel1" src="https://github.com/user-attachments/assets/2c765cd9-ec71-4b4c-b2b9-cca409f25fb2" />
 
 ### Nivel 2 — Jardín Micelar
 Caverna oval invadida por hongos y vegetación luminosa: verde oscuro, morado y azul brillante. **Mecánica especial:** zonas de esporas venenosas (veneno progresivo), raíces espinosas que ralentizan y rastros tóxicos de los slimes. Enemigos: slimes tóxicos, arácnidos de raíz, arqueros micelares y gusanos parasitarios. **Jefe:** La Matriarca de las Esporas → segundo fragmento.
 
-![Nivel 2](img-nivel2.png)
+<img width="823" height="623" alt="img-nivel2" src="https://github.com/user-attachments/assets/615cac0f-b3c5-4b4f-a644-effd819fe0bf" />
 
 ### Nivel 3 — Forja de los Titanes
 Instalación industrial subterránea: rojo, naranja, negro y metal; salas grandes. **Mecánica especial:** ríos de lava que cruzan las salas (con un puente central), y chorros de vapor que cambian de estado cada turno. Enemigos: diablillos de brasas, golems de magma, centinelas de hierro y salamandras de fuego. **Jefe:** El Coloso Fundidor → tercer fragmento.
 
-![Nivel 3](img-nivel3.png)
+<img width="825" height="622" alt="img-nivel3" src="https://github.com/user-attachments/assets/b1b4ff00-5723-494c-bbdb-a1599edbc360" />
 
 ### Nivel 4 — Archivo Sumergido
 Biblioteca inundada con estanterías: azul oscuro, turquesa y gris; salas anchas con estanterías. **Mecánica especial:** salas inundadas que ralentizan (te mueves a media velocidad) y corrientes de agua que te arrastran (flechas `>` `<`). Enemigos: escribas ahogados, libros malditos, espectros de tinta (atraviesan paredes) y sanguijuelas abisales. **Jefe:** El Bibliotecario Abismal → cuarto fragmento.
 
-![Nivel 4](img-nivel4.png)
+<img width="825" height="622" alt="img-nivel4" src="https://github.com/user-attachments/assets/3f0d0f89-5ff2-4f7b-9465-cbaf44fcadf3" />
 
 ### Nivel 5 — El Trono del Vacío
 Lo más profundo de El Umbral: salas en forma de rombo de obsidiana, negro, violeta y azul eléctrico. **Mecánica especial:** grietas dimensionales (`@`) que te teletransportan y zonas de corrupción (`%`) que dañan y debilitan. Enemigos: sabuesos de sombra, caballeros del vacío, acólitos corruptos y espectros dimensionales (se teletransportan). **Jefe final:** El Devoraluz, Devorador de Mundos (dos fases) → se completa la historia.
 
-![Nivel 5](img-nivel5.png)
+<img width="828" height="623" alt="img-nivel5" src="https://github.com/user-attachments/assets/2ab06b68-174a-461a-b793-36ea25e224fb" />
 
 ### Enemigos
 
