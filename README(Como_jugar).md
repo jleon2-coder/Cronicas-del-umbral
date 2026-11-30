@@ -56,3 +56,36 @@ Todos empiezan con 30 de oro, 2 pociones de vida y 2 de maná. Al subir de nivel
 ## Sistema de objetos y equipamiento
 
 Hay 4 ranuras de equipo: **arma, escudo, armadura y amuleto**. Equipar actualiza vida/maná máximos y defensa al instante. Rarezas: **común, raro y épico** (los raros y épicos tienen mejores estadísticas o efectos especiales). Los objetos se ven en el mapa (pociones, armas, armaduras, pergaminos, llaves y monedas, con el color según rareza) y se recogen al pisarlos. Los cofres dan oro y objetos que dependen del nivel actual; el cofre de la sala del tesoro da recompensas mejores.
+
+| Objeto | Tipo | Rareza | Estadísticas | Efecto especial | Valor (oro) | Aparece desde nivel |
+|---|---|---|---|---|---|---|
+| Espada oxidada | Cuerpo a cuerpo | común | daño 4, alcance 1.5 | - | 10 | 1 |
+| Daga de asesino | Cuerpo a cuerpo | común | daño 5, alcance 1.5 | 25% de golpe crítico (x2) | 25 | 1 |
+| Hacha de guerra | Cuerpo a cuerpo | raro | daño 9, alcance 1.5 | golpea a todos los enemigos adyacentes (70%) | 60 | 2 |
+| Martillo de guerra | Cuerpo a cuerpo | raro | daño 13, alcance 1.5 | 35% de aturdir 1 turno | 85 | 3 |
+| Espada rúnica | Cuerpo a cuerpo | épico | daño 19, alcance 2 | roba 25% del daño como vida | 200 | 4 |
+| Arco de cazador | A distancia | común | daño 5, alcance 6 | - | 20 | 1 |
+| Ballesta pesada | A distancia | raro | daño 12, alcance 6 | ignora 50% de la defensa | 75 | 2 |
+| Arco de precisión | A distancia | épico | daño 16, alcance 8 | 25% de golpe crítico (x2) | 190 | 4 |
+| Báculo arcano | Mágica | común | daño 6, alcance 5, coste 2 maná | - | 25 | 1 |
+| Grimorio de fuego | Mágica | raro | daño 10, alcance 5, coste 4 maná | daño de área (60%) alrededor del objetivo | 90 | 2 |
+| Vara de hielo | Mágica | raro | daño 9, alcance 5, coste 3 maná | 50% de congelar/aturdir 1 turno | 90 | 3 |
+| Orbe del vacío | Mágica | épico | daño 18, alcance 6, coste 6 maná | ignora toda la defensa | 220 | 4 |
+| Escudo de hierro | Escudo | común | def +3 | - | 20 | 1 |
+| Escudo de cripta | Escudo | raro | def +5 | devuelve daño a los atacantes cuerpo a cuerpo | 70 | 2 |
+| Égida de obsidiana | Escudo | épico | def +9, vida máx +20 | devuelve daño a los atacantes cuerpo a cuerpo | 180 | 4 |
+| Armadura antigua | Armadura | común | def +4, vida máx +10 | - | 35 | 1 |
+| Manto encantado | Armadura | raro | def +2, maná máx +20 | +1 maná por turno | 80 | 2 |
+| Armadura de la forja | Armadura | épico | def +9, vida máx +30 | reduce 60% el daño de lava | 200 | 3 |
+| Amuleto protector | Amuleto | común | def +2, vida máx +10 | - | 30 | 1 |
+| Amuleto del sello | Amuleto | raro | def +3, maná máx +15 | +1 maná por turno | 85 | 2 |
+| Corazón de obsidiana | Amuleto | épico | def +4, vida máx +25 | +2 vida por turno | 210 | 4 |
+| Poción de vida | Consumible | común | cura 35 PV | - | 15 | 1 |
+| Poción de maná | Consumible | común | recupera 25 maná | - | 15 | 1 |
+| Gran poción de vida | Consumible | raro | cura 80 PV | - | 45 | 3 |
+| Antídoto | Consumible | común | - | elimina el veneno | 12 | 1 |
+| Bomba explosiva | Consumible | común | daño 22, alcance 5 | explota (radio 1.5) a un enemigo visible | 25 | 1 |
+| Pergamino arcano | Consumible | raro | daño 28 | daño mágico a todos los enemigos visibles a <=5 | 55 | 2 |
+| Llave de mazmorra | Consumible | común | - | abre puertas selladas (Interactuar) | 30 | 1 |
+| Antorcha | Consumible | común | - | +3 de visión durante 40 turnos | 8 | 1 |
+| Kit de desarme | Consumible | común | - | desactiva las trampas adyacentes | 20 | 1 |
